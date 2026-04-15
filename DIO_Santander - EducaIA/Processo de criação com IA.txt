@@ -1,0 +1,61 @@
+
+**Processo de criação com IA:**
+
+1. **Briefing inicial** — O professor define tema, nível, duração e perfil da turma.
+2. **Geração assistida** — A IA produz o rascunho do plano, textos e exercícios.
+3. **Revisão docente** — O professor valida, corrige e adapta o material.
+4. **Diferenciação** — A IA propõe adaptações para perfis específicos.
+5. **Formatação** — Os materiais são organizados em documentos profissionais.
+6. **Etiquetagem** — Todas as seções recebem a tag `[Assistido por IA]`.
+
+### Avaliação
+
+[Assistido por IA]
+
+#### Instrumento Principal: Ticket de Saída
+
+O estudante desenha um retângulo representando **3/7** e escreve uma
+justificativa explicando por que a representação está correta.
+
+#### Rubrica de Avaliação (4 critérios × 3 níveis)
+
+| Critério | ⭐ Excelente (3 pts) | ✅ Bom (2 pts) | 🔄 A Melhorar (1 pt) |
+|----------|---------------------|----------------|----------------------|
+| **Divisão em partes iguais** | 7 partes rigorosamente iguais | 7 partes com pequenas variações | Partes visivelmente desiguais |
+| **Partes pintadas** | Exatamente 3 partes pintadas | 3 partes com marcação ambígua | Número incorreto de partes |
+| **Notação fracionária** | 3/7 escrita corretamente | Numerador/denominador trocados | Ausente ou incorreta |
+| **Justificativa** | Menciona partes iguais + numerador + denominador | Menciona 1 ou 2 dos 3 elementos | Ausente ou incoerente |
+
+**Faixas de classificação:**
+
+| Pontuação | Classificação |
+|-----------|---------------|
+| 10–12 | ⭐ Excelente |
+| 7–9 | ✅ Bom |
+| 4–6 | 🔄 A Melhorar |
+| 1–3 | 🔄 Atenção — requer intervenção |
+
+#### Evidências Complementares
+
+- Ficha de prática (Fase 3) — representações em dupla
+- Checklist de avaliação entre pares (Fase 4)
+- Observação da comunicação oral (Fase 5)
+
+---
+
+## 🤖 Ferramentas de IA Utilizadas
+
+### ChatGPT e Copilot
+
+[Assistido por IA]
+
+| Ferramenta | Função no Projeto | Exemplo de Uso |
+|------------|-------------------|----------------|
+| **ChatGPT (GPT-4)** | Geração de conteúdo pedagógico estruturado | Produção do plano de aula completo com 10 seções, incluindo objetivos mensuráveis, metodologia com minutagem e rubricas de avaliação |
+| **ChatGPT (GPT-4)** | Diferenciação pedagógica | Criação de adaptações detalhadas para Perfil A (dificuldade de leitura) e Perfil B (avançado), com fichas, checklists e tickets de saída adaptados |
+| **ChatGPT (GPT-4)** | Produção de exercícios | Elaboração de 5 questões (3 múltipla escolha + 2 abertas) com gabarito comentado e questão-desafio sobre frações equivalentes |
+| **Claude Opus 4.6** | Revisão, reestruturação e aprofundamento | Reformulação de materiais complementares (Versão 3), criação da atividade "Dominó Visual de Frações" e geração do código VBA para apresentação automatizada |
+| **Copilot** | Suporte na edição e formatação | Auxílio na revisão de texto, sugestões de formatação em Markdown e verificação de consistência entre documentos |
+
+**Fluxo de trabalho com IA:**
+

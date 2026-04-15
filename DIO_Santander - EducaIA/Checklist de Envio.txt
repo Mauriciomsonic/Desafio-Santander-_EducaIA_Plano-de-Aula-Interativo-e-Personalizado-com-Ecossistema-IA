@@ -1,0 +1,152 @@
+
+---
+
+## ✅ Checklist de Envio
+
+- [x] Plano de aula completo com 10 seções obrigatórias
+- [x] Tag `[Assistido por IA]` em todas as seções geradas com apoio de IA
+- [x] Materiais complementares (textos + exercícios + atividade prática)
+- [x] Adaptações para Perfil A (dificuldade de leitura)
+- [x] Adaptações para Perfil B (estudante avançado)
+- [x] Rubrica de avaliação em formato tabular (3 níveis × 4 critérios)
+- [x] Apresentação PowerPoint com tema dark/científico (16 slides)
+- [x] Código VBA compatível com PowerPoint 2010+
+- [x] Reflexão crítica sobre uso de IA (400–600 palavras)
+- [x] README.md completo com documentação do projeto
+- [x] Referências bibliográficas e legislação (BNCC, LGPD, ECA)
+- [x] Alinhamento com habilidades BNCC (EF06MA07, EF06MA08)
+- [x] Conformidade com LGPD (nenhum dado pessoal de alunos)
+- [x] Glossário bilíngue (PT-BR / EN) para internacionalização
+
+---
+
+## 👤 Créditos
+
+### Autor
+
+| | |
+|---|---|
+| **Nome** | Mauricio |
+| **Papel** | Planejamento, direção pedagógica, revisão e validação |
+| **Área** | Tecnologia da Informação aplicada à Educação |
+
+### Assistência de IA
+
+| Ferramenta | Desenvolvedor | Contribuição |
+|------------|---------------|--------------|
+| **Claude Opus 4.6** | Anthropic | Reestruturação do plano, materiais complementares v3, adaptações por perfil, código VBA, README |
+| **ChatGPT (GPT-4)** | OpenAI | Rascunho inicial do plano de aula, exercícios e sugestões pedagógicas |
+| **Copilot** | Microsoft | Suporte em edição, formatação e verificação de consistência |
+| **Perplexity Sonar** | Perplexity AI | Pesquisa de referências e validação de informações pedagógicas |
+
+### Referências Teóricas
+
+| Referência | Contribuição |
+|------------|--------------|
+| **BNCC** (MEC, 2018) | Habilidades EF06MA07 e EF06MA08; Competências Gerais 2, 4, 5 e 9 |
+| **Van de Walle, J.A.** et al. (2009). *Elementary and Middle School Mathematics* | Fundamentação sobre ensino de frações com modelos visuais |
+| **Lamon, S.J.** (2012). *Teaching Fractions and Ratios for Understanding* | Abordagem parte-todo e frações equivalentes |
+| **UNESCO** (2023). *AI and Education: Guidance for Policy-makers* | Diretrizes éticas para uso de IA na educação |
+| **LGPD** — Lei 13.709/2018 | Proteção de dados pessoais de menores |
+| **ECA** — Lei 8.069/1990 | Proteção especial a crianças e adolescentes |
+
+### Fontes de Inspiração
+
+- Taxonomia de Bloom revisada (Anderson & Krathwohl, 2001) — para
+  graduação dos objetivos de aprendizagem
+- Design Universal para Aprendizagem (UDL/CAST) — para as adaptações
+  por perfil
+- Avaliação formativa (Black & Wiliam, 1998) — para o design dos tickets
+  de saída e rubricas
+
+---
+
+## 💭 Reflexão Crítica
+
+[Assistido por IA — requer validação e personalização pelo autor]
+
+### O Papel da IA no Desenvolvimento deste Projeto
+
+A elaboração deste plano de aula revelou, de forma concreta, o potencial
+transformador e os limites reais das ferramentas de inteligência artificial
+aplicadas à educação. Ao longo do processo, a IA funcionou como uma
+**assistente incansável**, capaz de produzir rascunhos estruturados em
+minutos — algo que, manualmente, demandaria horas de trabalho. A geração
+do plano completo com dez seções, incluindo minutagem, objetivos
+mensuráveis alinhados à Taxonomia de Bloom e rubricas detalhadas,
+demonstrou que a IA é particularmente eficaz na **organização e
+sistematização** de conhecimento pedagógico já existente.
+
+No entanto, a experiência também evidenciou que **a IA não substitui o
+olhar do professor**. Em diversos momentos, foi necessário intervir para
+ajustar a linguagem ao nível real dos alunos do 6º ano, corrigir
+imprecisões nas representações visuais sugeridas e, sobretudo, garantir
+que as adaptações para os perfis A e B fossem pedagogicamente viáveis
+dentro da realidade de uma sala com 32 alunos e 50 minutos. A IA propôs
+estratégias elegantes, mas coube ao educador avaliar se eram
+**praticáveis** no contexto escolar concreto.
+
+### Questões Éticas e de Privacidade
+
+O uso de IA na educação levanta preocupações legítimas. A mais urgente,
+neste projeto, foi a **proteção de dados dos estudantes**. Seguimos
+rigorosamente a LGPD (Lei 13.709/2018) e o ECA (Lei 8.069/1990),
+garantindo que nenhum dado pessoal de alunos — nomes, desempenhos,
+diagnósticos — fosse inserido nas ferramentas de IA. A etiquetagem
+`[Assistido por IA]` em todas as seções não é mero formalismo: é um
+exercício de **transparência** que ensina, inclusive aos alunos, que
+conteúdos gerados por máquinas devem ser identificados como tal. Essa
+prática contribui para o desenvolvimento do **letramento digital crítico**,
+competência cada vez mais necessária na formação cidadã.
+
+### Ganhos de Tempo e Personalização
+
+O impacto na produtividade foi significativo. A produção dos materiais
+complementares — dois textos didáticos, cinco exercícios com gabarito
+comentado e uma atividade prática completa — foi realizada em uma fração
+do tempo que seria necessário sem IA. Mais relevante, porém, foi a
+capacidade de **personalização**: a criação de adaptações detalhadas para
+dois perfis distintos de aprendizagem, com fichas específicas, rubricas
+ajustadas e orientações para gestão simultânea em sala, seria
+extremamente custosa sem assistência computacional. A IA democratiza o
+acesso a um planejamento diferenciado que, antes, estava restrito a
+escolas com equipes pedagógicas robustas.
+
+### Lições Aprendidas
+
+Três lições se destacam: (1) **a qualidade do resultado depende da
+qualidade do briefing** — quanto mais específico e contextualizado o
+pedido ao modelo de IA, mais útil e preciso é o resultado; (2) **a
+revisão humana não é opcional** — em pelo menos três ocasiões, a IA gerou
+informações que, embora plausíveis, estavam imprecisas ou inadequadas
+para o contexto; (3) **o processo iterativo é essencial** — os melhores
+resultados vieram de ciclos de geração → revisão → refinamento, e não
+de pedidos únicos.
+
+### Limitações e Melhorias Futuras
+
+As ferramentas de IA utilizadas apresentaram limitações na geração de
+representações visuais matematicamente precisas — divisões de círculos
+em partes iguais, por exemplo, frequentemente resultaram em figuras
+distorcidas. Para versões futuras, seria valioso integrar ferramentas
+especializadas como GeoGebra ou Desmos para a produção de figuras. Além
+disso, a inclusão de **feedback automatizado** — onde a IA analisa padrões
+de erro nos tickets de saída e sugere intervenções — representaria um
+avanço significativo na personalização contínua do ensino.
+
+> **Palavra final:** A IA é uma ferramenta poderosa, mas o protagonismo
+> pedagógico permanece — e deve permanecer — nas mãos do professor.
+
+---
+
+<div align="center">
+
+**[Assistido por IA]** — Este README foi estruturado com auxílio de
+Claude Opus 4.6 (Anthropic) e requer validação do autor antes da
+publicação final.
+
+*Projeto desenvolvido no contexto de desafio em IA aplicada à Educação.*
+
+São Paulo, Brasil — Abril de 2026
+
+</div>

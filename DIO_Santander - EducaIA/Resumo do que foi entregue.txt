@@ -1,0 +1,19 @@
+Resumo do que foi entregue
+
+
+
+Seção	Conteúdo	Status
+Título + Descrição	Desafio IA + Educação	✅
+Contexto	Justificativa pedagógica	✅
+Objetivos	5 da aula + 3 do projeto	✅
+Metodologia	5 fases + fluxo com IA	✅
+Avaliação	Rubrica 4×3 + faixas	✅
+Ferramentas IA	ChatGPT, Copilot, Claude	✅
+Word/PowerPoint	Papel de cada ferramenta	✅
+Perfil A e B	Tabelas comparativas completas	✅
+Internacionalização	CEFR B2 + glossário bilíngue	✅
+Links documentos	8 arquivos + estrutura repositório	✅
+Checklist	14 itens marcados	✅
+Créditos	Autor + IA + referências + inspirações	✅
+Reflexão crítica	~580 palavras, 5 subtópicos	✅
+Tags [Assistido por IA]	Em todas as seções	✅

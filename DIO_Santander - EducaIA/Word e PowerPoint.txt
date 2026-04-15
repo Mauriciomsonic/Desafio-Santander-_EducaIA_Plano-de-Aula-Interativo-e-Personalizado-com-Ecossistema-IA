@@ -1,0 +1,128 @@
+
+### Word e PowerPoint
+
+[Assistido por IA]
+
+| Ferramenta | Papel no Projeto | Detalhes |
+|------------|------------------|----------|
+| **Microsoft Word** | Documentação formal | Formatação do plano de aula, materiais complementares e documento de adaptações. Uso de estilos, tabelas e cabeçalhos para organização profissional |
+| **Microsoft PowerPoint** | Apresentação visual | Criação automatizada de apresentação com 16 slides via código VBA. Tema dark/científico com paleta de cores personalizada (ciano, verde, laranja, roxo sobre fundo escuro) |
+| **PowerPoint VBA** | Automação | Script com ~1.200 linhas que gera todos os 16 slides programaticamente, incluindo shapes, textboxes, tabelas visuais e badges. Compatível com PowerPoint 2010+ |
+
+**Personalização do PowerPoint:**
+
+- **Tema visual:** Dark/Científico com fundo `RGB(15, 23, 42)`
+- **Paleta de cores:**
+  - Ciano `RGB(0, 212, 255)` — títulos e destaques
+  - Verde `RGB(0, 230, 150)` — subtítulos e positivos
+  - Laranja `RGB(255, 159, 67)` — alertas e Perfil A
+  - Roxo `RGB(167, 123, 255)` — Perfil B e desafios
+- **Tipografia:** Segoe UI (nativa no Windows)
+- **Formato:** 16:9 widescreen (960×540 pts)
+
+---
+
+## 👥 Personalizações para Dois Perfis de Usuário
+
+[Assistido por IA]
+
+### Perfil A — Estudante com Dificuldade de Leitura
+
+**Caracterização:** Aluno com ritmo de leitura mais lento, dificuldade na
+decodificação de enunciados longos e/ou vocabulário técnico. Pode haver
+diagnóstico associado (dislexia, transtorno de aprendizagem) ou defasagem
+em letramento.
+
+| Dimensão | Estratégia | Resultado Esperado |
+|----------|------------|-------------------|
+| **Linguagem** | Frases curtas (máx. 12 palavras), fonte 16, vocabulário cotidiano | Carga de leitura reduzida em ~70% |
+| **Materiais** | Retângulos pré-divididos no quadriculado; modelos com lacunas `__/__` | Carga de escrita reduzida em ~80% |
+| **Conteúdo** | Denominadores até 6 (frações: 1/2, 2/3, 3/4); modelo circular opcional | Foco no conceito sem sobrecarga |
+| **Apoio** | Colega-tutor (lê enunciados em voz alta, não faz pelo aluno) | Acesso ao conteúdo sem barreira de leitura |
+| **Avaliação** | Ticket adaptado: pintar 2/5 + completar frase-modelo + fração com lacunas | Evidência de compreensão matemática real |
+| **Tempo** | +5 min (início da aula seguinte) se necessário | Sem pressão temporal |
+
+**Filosofia:** Remover barreiras de acesso (leitura/escrita) para revelar
+a compreensão matemática real.
+
+### Perfil B — Estudante Avançado
+
+**Caracterização:** Aluno que domina pré-requisitos, demonstra curiosidade
+por conexões matemáticas mais profundas, conclui atividades rapidamente e
+precisa de desafios de extensão.
+
+| Dimensão | Estratégia | Resultado Esperado |
+|----------|------------|-------------------|
+| **Conteúdo extra** | Frações equivalentes + simplificação + soma complementar | Avanço conceitual dentro da ZDP |
+| **Cartões Relâmpago** | #1: Comparar 4/8 vs 1/2; #2: Simplificar 2/6 → 1/3 | Engajamento durante tempo de espera |
+| **Ficha de Extensão** | T1: Frações gêmeas; T2: Simplificação visual; T3: Problema contextualizado (den. 24) | Aprofundamento autônomo |
+| **Criador de Armadilhas** | Cria 1 cartão com erro sutil para desafiar colegas | Metacognição e avaliação crítica |
+| **Avaliação** | Ticket estendido: Parte 1 (= turma) + Parte 2 (equivalência) + Parte 3 (simplificação — bônus) | 9 pts + 3 bônus = até 12 pts |
+| **Papel social** | Pode assumir papel de tutor após concluir suas atividades | Colaboração sem competição |
+
+**Filosofia:** Adicionar camadas de profundidade para manter desafio e
+avançar conteúdo.
+
+### Quadro Comparativo Sintético
+
+| Aspecto | Perfil A | Perfil B |
+|---------|----------|----------|
+| Denominadores | Até 6 | Até 24 |
+| Escrita exigida | Lacunas e marcações | Justificativas dissertativas |
+| Conceitos extras | Nenhum (foco parte-todo) | Equivalência + simplificação |
+| Apoio humano | Colega-tutor | Autonomia; pode ser tutor |
+| Tempo extra | +5 min | Sem extra; extensões preenchem |
+| Ticket de saída | 9 pontos (3 critérios) | 9 + 3 bônus (4 critérios) |
+
+---
+
+## 🌐 Internacionalização
+
+[Assistido por IA]
+
+### Idioma e Nível
+
+| Parâmetro | Valor |
+|-----------|-------|
+| **Idioma do plano** | Português (Brasil) |
+| **Idioma secundário** | Inglês (para termos técnicos e README) |
+| **Nível CEFR do conteúdo** | **B2** (Upper-Intermediate) |
+| **Público-alvo linguístico** | Professores brasileiros de Matemática |
+
+### Orientações por Nível de Proficiência
+
+| Nível CEFR | Orientação de Uso |
+|------------|-------------------|
+| **A1–A2** | Utilizar apenas os materiais visuais (fichas, modelos retangulares/circulares) e o roteiro visual passo a passo. Os textos explicativos podem ser simplificados pelo professor com apoio de tradução assistida por IA. |
+| **B1** | Utilizar os textos 1 e 2 com apoio de glossário de termos matemáticos. Os exercícios de múltipla escolha são acessíveis. As questões abertas podem exigir suporte adicional na produção escrita. |
+| **B2** | Nível principal do material. Todo o conteúdo é acessível sem adaptação. O professor pode utilizar os materiais complementares e as adaptações por perfil integralmente. |
+| **C1–C2** | O material pode ser utilizado como base para expansão. Sugestão: explorar frações equivalentes em profundidade, conectar com razões e proporções, e utilizar a reflexão crítica sobre IA como exercício de letramento digital. |
+
+### Termos Técnicos — Glossário Bilíngue
+
+| Português | English | Definição |
+|-----------|---------|-----------|
+| Fração | Fraction | Representação de partes iguais de um todo |
+| Numerador | Numerator | Número acima do traço (partes consideradas) |
+| Denominador | Denominator | Número abaixo do traço (total de partes) |
+| Frações equivalentes | Equivalent fractions | Frações que representam a mesma quantidade |
+| Parte-todo | Part-whole | Relação entre uma parte e o inteiro |
+| Rubrica | Rubric | Instrumento de avaliação com critérios e níveis |
+
+---
+
+## 📎 Links para Documentos Relacionados
+
+| Documento | Formato | Descrição |
+|-----------|---------|-----------|
+| [Plano_de_Aula_IA.pdf](./docs/Plano_de_Aula_IA.pdf) | PDF | Plano de aula completo com 10 seções (contexto, objetivos, metodologia, rubrica, adaptações, referências) |
+| [Plano_de_Aula_IA.docx](./docs/Plano_de_Aula_IA.docx) | Word | Versão editável do plano de aula |
+| [Apresentacao_Aula_IA.pptx](./docs/Apresentacao_Aula_IA.pptx) | PowerPoint | Apresentação com 16 slides (tema dark/científico), gerada via VBA |
+| [Materiais_Complementares.pdf](./docs/Materiais_Complementares.pdf) | PDF | Textos didáticos, exercícios (5 questões + gabarito) e atividade "Dominó Visual de Frações" |
+| [Adaptacoes_Perfis.pdf](./docs/Adaptacoes_Perfis.pdf) | PDF | Documento completo de adaptações para Perfil A e Perfil B (13 páginas) |
+| [Reflexao_IA.pdf](./docs/Reflexao_IA.pdf) | PDF | Reflexão crítica sobre o uso de IA no projeto |
+| [Reflexao_IA.docx](./docs/Reflexao_IA.docx) | Word | Versão editável da reflexão crítica |
+| [GerarApresentacao.bas](./vba/GerarApresentacao.bas) | VBA | Código-fonte do gerador automático de apresentação (compatível com PowerPoint 2010+) |
+
+### Estrutura do Repositório
+
